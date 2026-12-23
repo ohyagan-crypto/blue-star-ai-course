@@ -4,21 +4,21 @@ let activeApiBase = DEFAULT_API_BASE;
 let apiBases = [DEFAULT_API_BASE];
 let expectedDatasetId = "";
 let minimumRegistrationRecords = 0;
-const sessions = ["12/14 台南場","12/15 高雄場","12/17 台北場","12/19 台中場"];
+const sessions = ["1/18 台南場","1/19 高雄場","1/21 台北場","1/23 台中場"];
 const sessionCapacities = {
-  "12/14 台南場": 40,
-  "12/15 高雄場": 90,
-  "12/17 台北場": 130,
-  "12/19 台中場": 130
+  "1/18 台南場": 0,
+  "1/19 高雄場": 0,
+  "1/21 台北場": 0,
+  "1/23 台中場": 0
 };
 const closedRegistrationSessions = new Set();
 const sessionInfo = {
-  "12/14 台南場": { title: "12/14（一）台南場", address: "台南市中華東路三段139號6樓（601室）", transit: "" },
-  "12/15 高雄場": { title: "12/15（二）高雄場", address: "高雄市中山二路2號13樓之2", transit: "捷運獅甲站 3 號出口" },
-  "12/17 台北場": { title: "12/17（四）台北場", address: "台北市中正區重慶南路一段10號6樓612室", transit: "捷運台北車站" },
-  "12/19 台中場": { title: "12/19（六）台中場", address: "台中市西屯區市政北七路186號3樓之3", transit: "捷運市政府站" }
+  "1/18 台南場": { title: "1/18（一）台南場", address: "台南市中華東路三段139號6樓（601室）", transit: "" },
+  "1/19 高雄場": { title: "1/19（二）高雄場", address: "高雄市中山二路2號13樓之2", transit: "捷運獅甲站 3 號出口" },
+  "1/21 台北場": { title: "1/21（四）台北場", address: "台北市中正區重慶南路一段10號6樓612室", transit: "捷運台北車站" },
+  "1/23 台中場": { title: "1/23（六）台中場", address: "台中市西屯區市政北七路186號3樓之3", transit: "捷運市政府站" }
 };
-const SCRIPT_VERSION = "2026112301";
+const SCRIPT_VERSION = "2026122301";
 const FALLBACK_ROSTER_URL = "./roster-fallback.json";
 const PIN_STORAGE_KEY = "blueCourseStaffPin";
 const CHECKIN_STATS_COLLAPSED_KEY = "blueCourseCheckinStatsCollapsed";

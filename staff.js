@@ -3,12 +3,12 @@ const API_REQUEST_TIMEOUT_MS = 12000;
 const PIN_STORAGE_KEY = "blueCourseStaffPin";
 let activeApiBase = DEFAULT_API_BASE;
 let apiBases = [DEFAULT_API_BASE];
-const sessions = ["12/14 台南場","12/15 高雄場","12/17 台北場","12/19 台中場"];
+const sessions = ["1/18 台南場","1/19 高雄場","1/21 台北場","1/23 台中場"];
 const sessionLabels = {
-  "12/14 台南場": "12/14（一）台南場",
-  "12/15 高雄場": "12/15（二）高雄場",
-  "12/17 台北場": "12/17（四）台北場",
-  "12/19 台中場": "12/19（六）台中場"
+  "1/18 台南場": "1/18（一）台南場",
+  "1/19 高雄場": "1/19（二）高雄場",
+  "1/21 台北場": "1/21（四）台北場",
+  "1/23 台中場": "1/23（六）台中場"
 };
 const MAX_CAPACITY = 999;
 
@@ -260,7 +260,7 @@ async function loadRoster() {
   const res = await fetchWithApiFallback("/api/roster", { cache: "no-store" });
   if (!res.ok) throw new Error("名單讀取失敗，請稍後再試。");
   const data = await res.json();
-  if (data.datasetId !== "december-20261123") throw new Error("12 月名單尚未連線，請稍後再試。");
+  if (data.datasetId !== "december-20261123") throw new Error("2027 年 1 月名單尚未連線，請稍後再試。");
   rosterData = { ...data, checkins: data.checkins.filter(item => item.status !== "undone") };
   renderStats();
   renderList();
