@@ -3,6 +3,7 @@ const API_REQUEST_TIMEOUT_MS = 12000;
 const PIN_STORAGE_KEY = "blueCourseStaffPin";
 let activeApiBase = DEFAULT_API_BASE;
 let apiBases = [DEFAULT_API_BASE];
+let expectedDatasetId = "";
 const sessions = ["1/18 台南場","1/19 高雄場","1/21 台北場","1/23 台中場"];
 const sessionLabels = {
   "1/18 台南場": "1/18（一）台南場",
@@ -26,6 +27,7 @@ async function loadApiConfig() {
     const res = await fetch(`./api-config.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error("api config unavailable");
     const config = await res.json();
+    expectedDatasetId = String(config.datasetId || "").trim();
     const candidates = [
       config.publicBase,
       ...(Array.isArray(config.publicBases) ? config.publicBases : []),
@@ -260,7 +262,7 @@ async function loadRoster() {
   const res = await fetchWithApiFallback("/api/roster", { cache: "no-store" });
   if (!res.ok) throw new Error("名單讀取失敗，請稍後再試。");
   const data = await res.json();
-  if (data.datasetId !== "december-20261123") throw new Error("2027 年 1 月名單尚未連線，請稍後再試。");
+  if (expectedDatasetId && data.datasetId !== expectedDatasetId) throw new Error("課程名單版本不一致，請重新整理後再試。");
   rosterData = { ...data, checkins: data.checkins.filter(item => item.status !== "undone") };
   renderStats();
   renderList();

@@ -1,28 +1,22 @@
 {
-    "sessions":  [
-                     "12/14 台南場",
-                     "12/15 高雄場",
-                     "12/17 台北場",
-                     "12/19 台中場"
-                 ],
-    "capacityBySession":  {
-                              "12/14 台南場":  40,
-                              "12/15 高雄場":  90,
-                              "12/17 台北場":  130,
-                              "12/19 台中場":  130
-                          },
-    "googleSheetUrl":  "https://docs.google.com/spreadsheets/d/11x2y7IidqYBtn1dF10plsvgpqoM7WmcSwEyHh1bufYE/edit?usp=drivesdk",
-    "registrations":  [
-
-                      ],
-    "checkins":  [
-
-                 ],
-    "cancellations":  [
-
-                      ],
-    "datasetId":  "december-20261123",
-    "recordCount":  0,
-    "updatedAt":  "2026-11-23T01:53:57.8084439Z",
-    "revision":  0
+  "sessions": [
+    "1/18 台南場",
+    "1/19 高雄場",
+    "1/21 台北場",
+    "1/23 台中場"
+  ],
+  "capacityBySession": {
+    "1/18 台南場": 40,
+    "1/19 高雄場": 90,
+    "1/21 台北場": 100,
+    "1/23 台中場": 110
+  },
+  "googleSheetUrl": "https://docs.google.com/spreadsheets/d/11x2y7IidqYBtn1dF10plsvgpqoM7WmcSwEyHh1bufYE/edit?usp=drivesdk",
+  "registrations": [],
+  "checkins": [],
+  "cancellations": [],
+  "datasetId": "december-20261123",
+  "recordCount": 0,
+  "updatedAt": "2026-12-23T09:47:22.086Z",
+  "revision": 728
 }

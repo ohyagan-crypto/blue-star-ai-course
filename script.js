@@ -6,10 +6,10 @@ let expectedDatasetId = "";
 let minimumRegistrationRecords = 0;
 const sessions = ["1/18 台南場","1/19 高雄場","1/21 台北場","1/23 台中場"];
 const sessionCapacities = {
-  "1/18 台南場": 0,
-  "1/19 高雄場": 0,
-  "1/21 台北場": 0,
-  "1/23 台中場": 0
+  "1/18 台南場": 40,
+  "1/19 高雄場": 90,
+  "1/21 台北場": 100,
+  "1/23 台中場": 110
 };
 const closedRegistrationSessions = new Set();
 const sessionInfo = {
@@ -18,7 +18,7 @@ const sessionInfo = {
   "1/21 台北場": { title: "1/21（四）台北場", address: "台北市中正區重慶南路一段10號6樓612室", transit: "捷運台北車站" },
   "1/23 台中場": { title: "1/23（六）台中場", address: "台中市西屯區市政北七路186號3樓之3", transit: "捷運市政府站" }
 };
-const SCRIPT_VERSION = "2026122301";
+const SCRIPT_VERSION = "2026122302";
 const FALLBACK_ROSTER_URL = "./roster-fallback.json";
 const PIN_STORAGE_KEY = "blueCourseStaffPin";
 const CHECKIN_STATS_COLLAPSED_KEY = "blueCourseCheckinStatsCollapsed";
